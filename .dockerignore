@@ -23,7 +23,6 @@ scripts
 finalwisp
 FINALWISP.md
 patches
-vendor
 ecosystem.config.cjs
 finalwisp.config.cjs
 repl.sh
